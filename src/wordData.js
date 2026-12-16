@@ -270,5 +270,5 @@ export const wordData = {
         {"kanji": "<ruby>世話をする<rt>せわをする</rt></ruby>", "type": "irv", "eng": "to take care of…(～の)", "group": "suru"},
         {"kanji": "<ruby>優勝する<rt>ゆうしょうする</rt></ruby>", "type": "irv", "eng": "to win a championship", "group": "suru"},
         {"kanji": "<ruby>戻ってくる<rt>もどってくる</rt></ruby>", "type": "irv", "eng": "(something/someone) comes back"}
-    ]
-};
+    ],
+    
